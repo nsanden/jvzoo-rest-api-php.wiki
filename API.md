@@ -60,6 +60,8 @@ URL: https://app.postradam.us
 
    `password=[string]`
 
+   `device_id=[string]`
+
 * **Success Response:**
 
   * **Code:** 200 <br />
