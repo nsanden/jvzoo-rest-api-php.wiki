@@ -33,7 +33,7 @@ URL: https://app.postradam.us
  
 * **Error Response:**
 
-  * **Code:** 404 NOT FOUND <br />
+  * **Code:** 200 <br />
   * **Content:** `{ false }`
 
 **Logout**
@@ -69,7 +69,7 @@ URL: https://app.postradam.us
  
 * **Error Response:**
 
-  * **Code:** 404 NOT FOUND <br />
+  * **Code:** 200 <br />
   * **Content:** `{ false }`
 
 **Get Status**
@@ -105,7 +105,7 @@ URL: https://app.postradam.us
  
 * **Error Response:**
 
-  * **Code:** 404 NOT FOUND <br />
+  * **Code:** 200 <br />
   * **Content:** `{ false }`
 
 **Pause**
@@ -179,5 +179,5 @@ URL: https://app.postradam.us
  
 * **Error Response:**
 
-  * **Code:** 404 NOT FOUND <br />
+  * **Code:** 200 <br />
   * **Content:** `{ false }`
