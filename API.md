@@ -146,7 +146,7 @@ URL: https://app.postradam.us
 
 * **URL**
 
-  /mobile/pause
+  /mobile/send-post
 
 * **Method:**
 
