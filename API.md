@@ -29,12 +29,12 @@ URL: https://app.postradam.us
 * **Success Response:**
 
   * **Code:** 200 <br />
-  * **Content:** `{ user_id : 12 }`
+  * **Content:** `{ user_id : 12, success: true }`
  
 * **Error Response:**
 
   * **Code:** 200 <br />
-  * **Content:** `{ false }`
+  * **Content:** `{ success: false }`
 
 **Logout**
 ----
@@ -65,12 +65,12 @@ URL: https://app.postradam.us
 * **Success Response:**
 
   * **Code:** 200 <br />
-  * **Content:** `{ true }`
+  * **Content:** `{ success: true }`
  
 * **Error Response:**
 
   * **Code:** 200 <br />
-  * **Content:** `{ false }`
+  * **Content:** `{ success: false }`
 
 **Get Status**
 ----
@@ -101,12 +101,12 @@ URL: https://app.postradam.us
 * **Success Response:**
 
   * **Code:** 200 <br />
-  * **Content:** `{ last : -155, next : 1992, paused : false }`
+  * **Content:** `{ last : -155, next : 1992, paused : false, success: true }`
  
 * **Error Response:**
 
   * **Code:** 200 <br />
-  * **Content:** `{ false }`
+  * **Content:** `{ success: false }`
 
 **Pause**
 ----
@@ -139,7 +139,7 @@ URL: https://app.postradam.us
 * **Success Response:**
 
   * **Code:** 200 <br />
-  * **Content:** `{ true }`
+  * **Content:** `{ success: true }`
  
 * **Error Response:**
 
@@ -175,9 +175,9 @@ URL: https://app.postradam.us
 * **Success Response:**
 
   * **Code:** 200 <br />
-  * **Content:** `{ true }`
+  * **Content:** `{ success: true }`
  
 * **Error Response:**
 
   * **Code:** 200 <br />
-  * **Content:** `{ false }`
+  * **Content:** `{ success: false }`
