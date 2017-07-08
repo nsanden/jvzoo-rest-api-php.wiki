@@ -144,7 +144,7 @@ URL: https://app.postradam.us
 * **Error Response:**
 
   * **Code:** 404 NOT FOUND <br />
-  * **Content:** `{ false }`
+  * **Content:** `{ success: false }`
 
 **Send Post**
 ----
