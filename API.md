@@ -170,6 +170,8 @@ URL: https://app.postradam.us
 
    `password=[string]`
 
+   `device_id=[string]`
+
    `operation=[int] (1=retry, 2=send now)`
 
 * **Success Response:**
